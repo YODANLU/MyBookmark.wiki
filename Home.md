@@ -21,6 +21,7 @@ http://goodtogreate.tistory.com/m/entry/Saving-and-Restoring
 
 Bert
 https://github.com/google-research/bert
+https://rosinality.github.io/2018/10/bert-pre-training-of-deep-bidirectional-transformers-for-language-understanding/
 
 Text classification
 https://github.com/brightmart/text_classification
