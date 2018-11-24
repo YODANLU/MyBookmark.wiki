@@ -1,6 +1,9 @@
 Welcome to the MyBookmark wiki!
 http://rednine.tistory.com/m/791
 
+Transfomer
+https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.Wo5Z1KjFI2w
+
 Why exp for softmax
 https://datascience.stackexchange.com/questions/23159/in-softmax-classifier-why-use-exp-function-to-do-normalization?rq=1
 
